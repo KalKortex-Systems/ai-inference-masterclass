@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-inference-masterclass"
+version = "1.0.0"
+description = "Helper package (kk_inference) for the KalKortex AI Inference Optimization Masterclass notebooks"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "KalKortex" }]
+# torch is intentionally not listed: Colab ships a CUDA build of PyTorch, and pip must never replace it.
+# Install PyTorch yourself elsewhere (https://pytorch.org/get-started/locally/).
+dependencies = [
+  "transformers>=4.45",
+  "numpy",
+  "matplotlib>=3.7",
+  "packaging",
+]
+
+[project.optional-dependencies]
+interactive = ["plotly>=5", "ipywidgets>=8", "pandas>=2"]
+dev = ["pytest>=8", "plotly>=5", "ipywidgets>=8", "pandas>=2", "nbformat>=5"]
+
+[project.urls]
+Homepage = "https://github.com/KalKortex-Systems/ai-inference-masterclass"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["model: loads Qwen2.5-0.5B-Instruct (skipped when it is not in the local Hugging Face cache)"]

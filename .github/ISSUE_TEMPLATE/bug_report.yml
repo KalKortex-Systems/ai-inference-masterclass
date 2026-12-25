@@ -1,0 +1,33 @@
+name: 🐞 Something does not work
+description: A cell fails, a chart is wrong, or the notebook will not run.
+labels: [bug]
+body:
+  - type: dropdown
+    id: lesson
+    attributes:
+      label: Lesson
+      options: ["01 · How LLM inference works"]
+    validations: { required: true }
+  - type: input
+    id: cell
+    attributes:
+      label: Cell or experiment
+      placeholder: "Experiment 08 · The KV cache"
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you run it?
+      options: [Google Colab (CPU), Google Colab (GPU), Local CPU, Local GPU]
+    validations: { required: true }
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment table
+      description: Paste the table printed by the setup section (device, PyTorch, Transformers).
+      render: text
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the full error message if there is one.
+    validations: { required: true }

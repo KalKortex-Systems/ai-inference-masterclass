@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# written by the notebooks at run time
+kk_outputs/
+inf001b_results.zip
+results/
+!lessons/*/results/

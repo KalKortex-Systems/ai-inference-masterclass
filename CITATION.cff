@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this course material, please cite it as below."
+title: "AI Inference Optimization Masterclass"
+type: software
+authors:
+  - name: "KalKortex"
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/KalKortex-Systems/ai-inference-masterclass"
+keywords:
+  - llm inference
+  - kv cache
+  - transformers
+  - sampling
+  - education

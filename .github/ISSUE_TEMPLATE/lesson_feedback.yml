@@ -1,0 +1,15 @@
+name: 💡 Lesson feedback
+description: Something was confusing, wrong, or could be explained better.
+labels: [content]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Lesson and section
+      placeholder: "01 · Experiment 06 · Top-P"
+    validations: { required: true }
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+    validations: { required: true }
